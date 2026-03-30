@@ -1,19 +1,19 @@
 extends RigidBody2D
 
-var VELOCIDAD = 600.0
+var velocidadDePelota = 600.0
 const AUMENTO = 15
 
 func _ready() -> void:
-	gravity_scale = 0
-	linear_damp = 0
-	top_level = true
-	contact_monitor = true
-	max_contacts_reported = 4
-	linear_velocity = Vector2(VELOCIDAD, -VELOCIDAD).normalized() * VELOCIDAD
+	gravity_scale = 0 # Esto es para que no haya gravedad y la pelota solamente rebote
+	linear_damp = 0 # esto es para que la pelota no frene
+	top_level = true # la pelota aca es indepeiente de la nube
+	contact_monitor = true 
+	max_contacts_reported = 1
+	linear_velocity = Vector2(velocidadDePelota, -velocidadDePelota).normalized() * velocidadDePelota
 
 func _physics_process(delta: float) -> void:
-	VELOCIDAD += AUMENTO * delta
-	linear_velocity = linear_velocity.normalized() * VELOCIDAD
+	velocidadDePelota += AUMENTO * delta
+	linear_velocity = linear_velocity.normalized() * velocidadDePelota
 	if position.y > 730:
 		get_tree().change_scene_to_file("res://Mapa/GameOver.tscn")
 	
