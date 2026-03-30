@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-const VELOCIDAD = 400
+const VELOCIDAD = 650
 const LIMITE_IZQUIERDA = -700
 const LIMITE_DERECHA = 1500
 
@@ -8,7 +8,7 @@ const LIMITE_DERECHA = 1500
 
 func _physics_process(delta: float) -> void:
 	velocity = Vector2.ZERO
-
+	position.y = 650
 	if Input.is_action_pressed("ui_left"):
 		velocity.x = -VELOCIDAD
 		sprite.flip_h = true

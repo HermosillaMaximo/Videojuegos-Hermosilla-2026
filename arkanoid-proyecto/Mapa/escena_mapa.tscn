@@ -27,7 +27,7 @@ bounce = 1.0
 size = Vector2(20, 649)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wr1jr"]
-size = Vector2(99, 68)
+size = Vector2(97.00009, 14)
 
 [node name="EscenaMapa" type="Node2D" unique_id=2027412917]
 
@@ -71,7 +71,7 @@ offset_right = 1312.0
 offset_bottom = 651.0
 
 [node name="EscenaPelota" parent="." unique_id=154800636 instance=ExtResource("1_baaib")]
-position = Vector2(476, 473)
+position = Vector2(-50, -10)
 
 [node name="Nube" type="CharacterBody2D" parent="." unique_id=836820464]
 position = Vector2(580, 617)
@@ -84,7 +84,7 @@ scale = Vector2(0.032381855, 0.045235325)
 texture = ExtResource("3_l4ojs")
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Nube" unique_id=1130235859]
-position = Vector2(3.5, -1)
+position = Vector2(-0.5, -21)
 shape = SubResource("RectangleShape2D_wr1jr")
 
 [node name="Area2D" parent="." unique_id=1969216363 instance=ExtResource("4_l4ojs")]

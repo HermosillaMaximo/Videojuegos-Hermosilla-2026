@@ -1,0 +1,37 @@
+[gd_scene format=3 uid="uid://h1ajiucomaxm"]
+
+[ext_resource type="Script" uid="uid://d2plyy7lk5q1x" path="res://Mapa/game_over.gd" id="1_y84lr"]
+[ext_resource type="Texture2D" uid="uid://bao40ixwdwkv" path="res://game_over_PNG56.png" id="2_e186o"]
+
+[node name="Control" type="Control" unique_id=104206907]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 1366.0
+offset_bottom = 730.0
+script = ExtResource("1_y84lr")
+
+[node name="ColorRect" type="ColorRect" parent="." unique_id=941526140]
+layout_mode = 0
+offset_left = 1.0
+offset_top = -1.0
+offset_right = 1300.0
+offset_bottom = 727.0
+color = Color(0.10913602, 0.19391155, 0.12581477, 1)
+
+[node name="Button" type="Button" parent="." unique_id=1202446874]
+layout_mode = 0
+offset_left = 551.0
+offset_top = 392.0
+offset_right = 627.0
+offset_bottom = 423.0
+theme_override_colors/font_color = Color(0.658587, 0.99060804, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0, 0, 1)
+text = "Reiniciar
+"
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=822090195]
+position = Vector2(585.00006, 309)
+scale = Vector2(0.48674253, 0.44507575)
+texture = ExtResource("2_e186o")
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]

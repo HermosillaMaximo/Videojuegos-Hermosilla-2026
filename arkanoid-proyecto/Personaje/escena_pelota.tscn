@@ -13,7 +13,7 @@ radius = 17.0
 [node name="EscenaPelota" type="Node2D" unique_id=154800636]
 
 [node name="Pelota" type="RigidBody2D" parent="." unique_id=1675027847 groups=["ball"]]
-position = Vector2(62, 38)
+position = Vector2(591, 528)
 physics_material_override = SubResource("PhysicsMaterial_pqolp")
 gravity_scale = 0.0
 script = ExtResource("1_pqolp")
