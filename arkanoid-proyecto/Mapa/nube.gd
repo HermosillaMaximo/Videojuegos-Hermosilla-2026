@@ -1,6 +1,6 @@
 extends CharacterBody2D
 
-const VELOCIDAD = 650
+const velocidad = 650
 const bordeIzquierdo = -700
 const bordeDerecho = 1500
 
@@ -12,12 +12,12 @@ func _physics_process(delta: float) -> void:
 	
 	# con esto hago que se mueva la nube con las flechitas
 	if Input.is_action_pressed("ui_left"):
-		velocity.x = -VELOCIDAD
+		velocity.x = -velocidad
 		sprite.flip_h = true
 
 	# con esto hago que se mueva la nube con las flechitas pal otro lado
 	if Input.is_action_pressed("ui_right"):
-		velocity.x = VELOCIDAD
+		velocity.x = velocidad
 		sprite.flip_h = false
 
 	move_and_slide()

@@ -13,9 +13,12 @@ radius = 17.0
 [node name="EscenaPelota" type="Node2D" unique_id=154800636]
 
 [node name="Pelota" type="RigidBody2D" parent="." unique_id=1675027847 groups=["ball"]]
+top_level = true
 position = Vector2(591, 528)
 physics_material_override = SubResource("PhysicsMaterial_pqolp")
 gravity_scale = 0.0
+contact_monitor = true
+max_contacts_reported = 4
 script = ExtResource("1_pqolp")
 
 [node name="Sprite2D" type="Sprite2D" parent="Pelota" unique_id=149205637]
