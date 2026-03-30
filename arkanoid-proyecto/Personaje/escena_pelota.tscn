@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://2bakrjplcnag"]
+
+[ext_resource type="Script" uid="uid://dsryl2ob25jxo" path="res://Personaje/pelota.gd" id="1_pqolp"]
+[ext_resource type="Texture2D" uid="uid://cy6sl36r45gx" path="res://Personaje/esfera de dragon.png" id="2_fur0q"]
+
+[sub_resource type="PhysicsMaterial" id="PhysicsMaterial_pqolp"]
+friction = 0.0
+bounce = 1.0
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_ji16c"]
+radius = 17.0
+
+[node name="EscenaPelota" type="Node2D" unique_id=154800636]
+
+[node name="Pelota" type="RigidBody2D" parent="." unique_id=1675027847 groups=["ball"]]
+position = Vector2(62, 38)
+physics_material_override = SubResource("PhysicsMaterial_pqolp")
+gravity_scale = 0.0
+script = ExtResource("1_pqolp")
+
+[node name="Sprite2D" type="Sprite2D" parent="Pelota" unique_id=149205637]
+position = Vector2(43.875, 39.124996)
+scale = Vector2(0.077083334, 0.06708332)
+texture = ExtResource("2_fur0q")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Pelota" unique_id=623078287]
+position = Vector2(43, 38)
+shape = SubResource("CircleShape2D_ji16c")

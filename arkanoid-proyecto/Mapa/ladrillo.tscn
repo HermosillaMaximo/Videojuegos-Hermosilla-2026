@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://d0j2yannv0adn"]
+
+[ext_resource type="Script" uid="uid://myo7ni4ai5tg" path="res://Mapa/ladrillo.gd" id="1_u27af"]
+[ext_resource type="Texture2D" uid="uid://casc14dafsmoq" path="res://Personaje/ladrillo.png" id="2_dh2a0"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dh6dh"]
+size = Vector2(87, 31.5)
+
+[node name="Area2D" type="Area2D" unique_id=1969216363]
+script = ExtResource("1_u27af")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1264554720]
+position = Vector2(100, 38)
+scale = Vector2(0.25285715, 0.17428572)
+texture = ExtResource("2_dh2a0")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=469434648]
+position = Vector2(101, 38.25)
+shape = SubResource("RectangleShape2D_dh6dh")
+
+[connection signal="body_entered" from="." to="." method="_on_body_entered"]

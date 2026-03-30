@@ -1,0 +1,25 @@
+[gd_scene format=3 uid="uid://fd7s6yxw5mg2"]
+
+[ext_resource type="Script" uid="uid://bwemplcsx5g0r" path="res://Personaje/personaje.gd" id="1_2lj8d"]
+[ext_resource type="Texture2D" uid="uid://b65n2fwg73hrg" path="res://Personaje/NubeVoldaora.webp" id="2_kjqvu"]
+[ext_resource type="PackedScene" uid="uid://bnv2ktvpl6icu" path="res://Mapa/escena_mapa.tscn" id="3_jjtfa"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_dieol"]
+size = Vector2(224, 111)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=149694989]
+position = Vector2(-10, -35)
+motion_mode = 1
+script = ExtResource("1_2lj8d")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1235028867]
+position = Vector2(543.0128, 617)
+scale = Vector2(-0.07244496, 0.07747648)
+texture = ExtResource("2_kjqvu")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=780305122]
+position = Vector2(545, 616.5)
+shape = SubResource("RectangleShape2D_dieol")
+
+[node name="EscenaMapa" parent="." unique_id=2027412917 instance=ExtResource("3_jjtfa")]
+position = Vector2(10, 35)
