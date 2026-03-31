@@ -29,3 +29,5 @@ texture = ExtResource("2_fur0q")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Pelota" unique_id=623078287]
 position = Vector2(43, 38)
 shape = SubResource("CircleShape2D_ji16c")
+
+[connection signal="body_entered" from="Pelota" to="Pelota" method="_on_body_entered"]
